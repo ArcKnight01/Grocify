@@ -1,2 +1,5 @@
 # Grocify
-A grocery store mapping service written in Java coded on Android Studio
+
+A grocery store mapping service written in Java (Android Studio).
+
+Created February 2022.
