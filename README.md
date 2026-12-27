@@ -31,7 +31,7 @@ A grocery store mapping service written in Java (Android Studio).
 
 Created February 2022.
 
-Grocify was the MIT Blueprint Hackathon prototype related to [EZ-Shop](https://www.aidanrc.com/ez-shop-llc-start-up/). The archived Android project includes a product list, search and item views, a map activity, and integration with Firebase. It is a historical prototype rather than an actively deployed grocery service.
+Grocify was the MIT Blueprint Hackathon prototype related to [EZ-Shop](https://www.aidanrc.com/ez-shop-llc-start-up/). The Android project includes a product list, search and item views, a map activity, and integration with Firebase. Grocify is a hackathon prototype rather than an actively deployed grocery service.
 
 ## Software Architecture
 
@@ -76,7 +76,7 @@ Grocify/
 
 ## Dependencies
 
-The versions below are declared in the original Gradle configuration, not a claim of compatibility with the latest tools.
+The original Gradle build specifies the following dependencies.
 
 - Android Gradle Plugin 7.1.1; Gradle wrapper 7.2.
 - SDK compile/target 32, minimum 23.
@@ -99,7 +99,7 @@ git clone https://github.com/ArcKnight01/Grocify.git
 cd Grocify
 ```
 
-Open the directory as an existing Android Studio project and use the included Gradle wrapper to resolve the declared dependencies. The original Firebase project is an external service; current availability is not established.
+Open the directory as an existing Android Studio project and use the included Gradle wrapper to resolve the dependencies. Firebase features depend on an accessible Firebase project.
 
 ## Build
 
@@ -109,13 +109,13 @@ The app module is configured in [app/build.gradle](app/build.gradle). With the o
 ./gradlew assembleDebug
 ```
 
-This command has not been verified against the historical project in the current environment.
+Later Android SDK and Gradle versions may require updates to the original build configuration.
 
 ## Usage
 
 ### Android application
 
-The original application starts from the launcher activity defined in [AndroidManifest.xml](app/src/main/AndroidManifest.xml). The project contains screens for browsing products, viewing individual food items and displaying the map. Current functionality, Firebase access and installation on current Android devices have not been verified.
+The application starts from the launcher activity defined in [AndroidManifest.xml](app/src/main/AndroidManifest.xml). The project contains screens for browsing products, viewing individual food items and displaying the map. The original prototype targets Android SDK 32; use of Firebase features requires a functioning Firebase backend.
 
 ## Configuration
 
@@ -126,7 +126,7 @@ The original application starts from the launcher activity defined in [AndroidMa
 ## Authors and Contributors
 
 - [Aidan Carrier (ArcKnight01)](https://github.com/ArcKnight01) — repository owner and contributor.
-- `edsumpena` — contributor credited in the original Git commit history.
+- `edsumpena` — contributor.
 
 ## References
 
